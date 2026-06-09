@@ -68,7 +68,7 @@ export const CATEGORIES: Category[] = [
     emoji: "📚",
     description: "학원·도서관 부재, 방과 후 돌봄 공백",
     color: "#059669",
-    hasDetailPage: false,
+    hasDetailPage: true,
     examples: [
       "공공도서관 5km 이상 거리",
       "방과 후 돌봄 신청 탈락",
@@ -94,7 +94,7 @@ export const CATEGORIES: Category[] = [
     emoji: "🚨",
     description: "범죄·재난 우려 구역, 가로등·CCTV 부재",
     color: "#DB2777",
-    hasDetailPage: false,
+    hasDetailPage: true,
     examples: ["여성 안심 귀가 사각", "어린이 보호구역 단속 부재", "재난 알림 사각"],
   },
   {
@@ -103,7 +103,7 @@ export const CATEGORIES: Category[] = [
     emoji: "🌳",
     description: "대기·소음·쓰레기 처리 사각",
     color: "#16A34A",
-    hasDetailPage: false,
+    hasDetailPage: true,
     examples: ["미세먼지 측정소 부재", "소음 민원 다발 구역", "쓰레기 수거 사각"],
   },
   {
@@ -112,7 +112,7 @@ export const CATEGORIES: Category[] = [
     emoji: "🏘️",
     description: "노후 주거, 청년·신혼 임대 부족",
     color: "#9333EA",
-    hasDetailPage: false,
+    hasDetailPage: true,
     examples: ["30년 이상 노후 빌라 밀집", "청년 임대주택 미공급", "주거 취약 1인 가구"],
   },
   {
@@ -121,7 +121,7 @@ export const CATEGORIES: Category[] = [
     emoji: "🥬",
     description: "신선식품 접근성, 도시락 결식 우려",
     color: "#EAB308",
-    hasDetailPage: false,
+    hasDetailPage: true,
     examples: ["식료품 마트 도보 20분 이상", "결식아동 도시락 사각", "전통시장 쇠퇴"],
   },
   {
@@ -130,7 +130,7 @@ export const CATEGORIES: Category[] = [
     emoji: "🎓",
     description: "청년 일자리·주거·심리 지원 공백",
     color: "#0EA5E9",
-    hasDetailPage: false,
+    hasDetailPage: true,
     examples: ["청년 일자리센터 부재", "1인 가구 청년 고립", "심리상담 6개월 대기"],
   },
   {
@@ -139,7 +139,7 @@ export const CATEGORIES: Category[] = [
     emoji: "🌐",
     description: "다국어 행정, 다문화 가정 지원 공백",
     color: "#F97316",
-    hasDetailPage: false,
+    hasDetailPage: true,
     examples: ["다국어 통역 행정 부재", "다문화 자녀 학업 지원", "외국인 의료 통역 공백"],
   },
   {
@@ -148,7 +148,7 @@ export const CATEGORIES: Category[] = [
     emoji: "📱",
     description: "디지털 소외, 키오스크·앱 접근성 사각",
     color: "#64748B",
-    hasDetailPage: false,
+    hasDetailPage: true,
     examples: ["키오스크 사용 어려움 다발", "행정 앱 노년층 사용 곤란", "5G 음영 지역"],
   },
 ];

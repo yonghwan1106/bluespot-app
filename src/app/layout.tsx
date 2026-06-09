@@ -75,7 +75,9 @@ function SiteHeader() {
         <nav className="flex items-center gap-0.5 text-sm">
           {[
             { href: "/map",                      label: "지도" },
-            { href: "/report",                   label: "독자투고" },
+            { href: "/bsi",                      label: "BSI" },
+            { href: "/dashboard",                label: "대시보드" },
+            { href: "/report",                   label: "독자투고", hidden: true },
             { href: "/article/seoul-medical-gap",label: "보도",   hidden: true },
             { href: "/about",                    label: "발행정보", hidden: true },
           ].map(({ href, label, hidden }) => (
