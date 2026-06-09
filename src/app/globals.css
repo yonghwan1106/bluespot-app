@@ -154,11 +154,6 @@ p {
   z-index: 0;
 }
 
-.contour-bg > * {
-  position: relative;
-  z-index: 1;
-}
-
 /* ── Staggered animation delays ── */
 .animate-delay-100 { animation-delay: 0.1s; }
 .animate-delay-200 { animation-delay: 0.2s; }

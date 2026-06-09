@@ -9,7 +9,7 @@ export default function HomePage() {
   return (
     <div className="relative">
       {/* ── HERO — 잡지 표지 ── */}
-      <section className="contour-bg relative overflow-hidden min-h-[88vh] flex flex-col justify-center" style={{ background: 'linear-gradient(135deg, #0A1628 0%, #102040 55%, #1a3464 100%)' }}>
+      <section className="contour-bg relative overflow-hidden min-h-[72vh] flex flex-col justify-start" style={{ background: 'linear-gradient(135deg, #0A1628 0%, #102040 55%, #1a3464 100%)' }}>
         {/* Contour SVG overlay */}
         <div className="absolute inset-0 opacity-[0.06] pointer-events-none select-none">
           <svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg" className="w-full h-full" preserveAspectRatio="xMidYMid slice">
@@ -34,7 +34,7 @@ export default function HomePage() {
           </svg>
         </div>
 
-        <div className="relative z-10 mx-auto max-w-7xl px-4 py-16 sm:py-24 w-full">
+        <div className="relative z-10 mx-auto max-w-7xl px-4 pt-12 pb-14 sm:pt-16 sm:pb-16 lg:pt-20 lg:pb-14 w-full">
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             {/* Left: Hero text */}
             <div>
@@ -322,7 +322,7 @@ function MiniMapInfographic() {
       </div>
 
       {/* SVG map */}
-      <svg viewBox="0 0 100 100" className="w-full" style={{ height: '280px' }}>
+      <svg viewBox="0 0 100 100" className="w-full" style={{ height: '240px' }}>
         {/* Graticule */}
         <g stroke="#C4873B" strokeWidth="0.2" opacity="0.3" strokeDasharray="1,4">
           {[25, 50, 75].map(v => (
